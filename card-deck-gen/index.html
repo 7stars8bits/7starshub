@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ASCII Card Deck Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <pre class="terminal__content" data-section="header">Loading...</pre>
+    </header>
+
+    <section class="terminal">
+      <div class="terminal__view" data-view="config">
+        <pre class="terminal__content" data-section="config">Loading...</pre>
+      </div>
+
+      <div class="terminal__view" data-view="session">
+        <pre class="terminal__content" data-section="hand">Loading...</pre>
+        <pre class="terminal__content" data-section="session">Loading...</pre>
+      </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="section">
+            <hr>
+            <p>© 2026 - 7 stars 8 bits</p>
+            <a href="mailto:sevenstars8bits@outlook.com">Share Your Feedback With Us!</a>
+        </div>
+    </footer>
+  </main>
+
+  <script src="card-deck-gen.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

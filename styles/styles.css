@@ -1,0 +1,88 @@
+body {
+    background-color: #0b0e13;
+    color: #38dd00;
+    font-family: "IBM Plex Mono", "Press Start 2P", monospace, sans-serif;
+    font-optical-sizing: auto;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.5;
+    margin: 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+.header {
+    margin-bottom: auto;
+    padding: 1rem;
+    text-align: center;
+    font-weight: 800;
+}
+
+.footer {
+    padding: 1rem;
+    text-align: center;
+    font-weight: 400;
+    margin-top: auto; /* pushes footer to the bottom */
+}
+
+h1 {
+    font-size: 48px;
+}
+
+.section {
+    padding: 0.5rem 1rem;
+}
+
+.link-button {
+    border: 2px solid transparent;
+    border-radius: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: 400;
+    line-height: 1.5;
+    padding: 0.6rem 1rem;
+    text-align: center;
+    color: #598e89;
+    transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out;
+    vertical-align: middle;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.link-button:hover {
+    color: #38dd00 !important;
+    background-color: #0f141c;
+    text-decoration: none;
+    border: 2px solid #38dd00 !important;
+}
+
+.link-button:active {
+    background-color: #0f141c;
+    text-decoration: none;
+    border: 2px solid #38dd00;
+}
+
+.link-button:focus {
+    background-color: transparent;
+    text-decoration: none;
+    border: 2px solid transparent;
+    outline: none;
+}
+
+.link-button:visited {
+    color: inherit;
+    font-weight: bold;
+    background-color: inherit;
+    border: inherit;
+}
+.button-grid {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    justify-content: center;
+    gap: 1rem;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid #8db726;
+    margin: 1.5rem 0;
+}
